@@ -9,7 +9,7 @@ El projecte [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/) també forma 
 Podem trobar més informació de ROLSAC classificada en els següents punts:<br>
 
 * [[Introducció]]
-* [Documentació]
+* [[Documentació]]
 * <a href="http://sourceforge.net/news/?group_id=326400" target="_blank">Notícies</a>
 * <a href="http://sourceforge.net/apps/mantisbt/rolsac/roadmap_page.php" target="_blank">Full de Ruta(Roadmap)</a>
 * <a href="http://sourceforge.net/projects/rolsac/forums/forum/1156120" target="_blank">FAQ</a>

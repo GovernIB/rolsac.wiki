@@ -18,9 +18,7 @@ Podem trobar més informació de ROLSAC classificada en els següents punts:<br>
 * <a href="http://sourceforge.net/projects/rolsac/" target="_blank">Projecte Sourceforge</a>
 
 
-Enviau les vostres dubtes o problemes a [[img src=Otaemail.jpg alt=OTAEMail]]
-
-XX <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#111;&#116;&#97;&#101;&#64;&#102;&#117;&#110;&#100;&#97;&#99;&#105;&#111;&#98;&#105;&#116;&#46;&#111;&#114;&#103;">&#x6f;&#x74;&#x61;&#x65;&#64;&#x66;&#117;&#110;&#x64;&#x61;&#99;&#105;&#111;&#98;&#x69;&#116;&#46;&#111;&#114;&#x67;</a> XX
+Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#111;&#116;&#97;&#101;&#64;&#102;&#117;&#110;&#100;&#97;&#99;&#105;&#111;&#98;&#105;&#116;&#46;&#111;&#114;&#103;">&#x6f;&#x74;&#x61;&#x65;&#64;&#x66;&#117;&#110;&#x64;&#x61;&#99;&#105;&#111;&#98;&#x69;&#116;&#46;&#111;&#114;&#x67;</a>
 
 
 #Captures de Pantalla

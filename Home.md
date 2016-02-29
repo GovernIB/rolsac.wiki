@@ -13,8 +13,8 @@ Podem trobar més informació de ROLSAC classificada en els següents punts:<br>
 * [Codi Font](https://github.com/GovernIB/rolsac)
 * [[Comitè del Producte]]
 * [[Desenvolupadors]]
-* [Instal·lació]
-* [Referències]
+* [[Instal·lació]]
+* [[Referències]]
 * <a href="http://sourceforge.net/projects/rolsac/" target="_blank">Projecte Sourceforge</a>
 
 

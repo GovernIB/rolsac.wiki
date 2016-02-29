@@ -1,0 +1,77 @@
+#  ROLSAC - Gestor de continguts administratius #
+
+
+ROLSAC és un gestor de continguts administratius. Per obtenir una idea del que és ROLSAC es pot llegir els següent articles disponibles en la web de l'Ibit: "[ROLSAC,SISTRA i HELIUM](http://blog.ibit.org/?p=5518 )" i "[Rolsac: Gestor de contenidos administrativos](http://blog.ibit.org/?p=3307)".<br>
+ROLSAC forma part del que s'ha anomenat el KitAnibal format pel següent conjunt de productes informàtics: [ROLSAC](http://sourceforge.net/apps/mediawiki/rolsac/), [SISTRA](http://sourceforge.net/apps/mediawiki/sistra/), [HELIUM](http://sourceforge.net/apps/mediawiki/gehelium), [REGISTRE](http://sourceforge.net/apps/mediawiki/registre/) i [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/).<br><br>
+
+Podem trobar més informació de ROLSAC classificada en els següents punts:<br>
+
+* [Introducció]
+* [Documentació]
+* <a href="http://sourceforge.net/news/?group_id=326400" target="_blank">Notícies</a>
+* <a href="http://sourceforge.net/apps/mantisbt/rolsac/roadmap_page.php" target="_blank">Full de Ruta(Roadmap)</a>
+* <a href="http://sourceforge.net/projects/rolsac/forums/forum/1156120" target="_blank">FAQ</a>
+* [Comitè del Producte]
+* [Desenvolupadors]
+* [Instal·lació]
+* [Referències]
+* <a href="http://sourceforge.net/projects/rolsac/" target="_blank">Projecte Sourceforge</a>
+
+
+Enviau les vostres dubtes o problemes a [[img src=Otaemail.jpg alt=OTAEMail]]
+
+
+#project_screenshots
+
+
+<div class="">
+  
+  <div class="screenshot">
+    <div class="image">
+      <a href="/p/rolsac/screenshot/313665.jpg"><img alt="Screenshot thumbnail" src="/p/rolsac/screenshot/313665.jpg/thumb"/></a>
+      
+      <br/>
+      Back Office de Rolsac
+      
+    </div>
+    
+  </div>
+  
+  <div class="screenshot">
+    <div class="image">
+      <a href="/p/rolsac/screenshot/313669.jpg"><img alt="Screenshot thumbnail" src="/p/rolsac/screenshot/313669.jpg/thumb"/></a>
+      
+      <br/>
+      Detalls del Procediment de petició de Llicència d'Obra
+      
+    </div>
+    
+  </div>
+  
+  <div class="screenshot">
+    <div class="image">
+      <a href="/p/rolsac/screenshot/313667.jpg"><img alt="Screenshot thumbnail" src="/p/rolsac/screenshot/313667.jpg/thumb"/></a>
+      
+      <br/>
+      Procediments Administratius de Santa Margalida
+      
+    </div>
+    
+  </div>
+  
+  <div class="screenshot">
+    <div class="image">
+      <a href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313663.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313663_thumb.jpg"/></a>
+
+
+
+
+      <br/>
+      Pantalla d'Autentificació
+      
+    </div>
+    
+  </div>
+  
+</div>
+<hr/><p></p></div>

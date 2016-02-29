@@ -1,4 +1,4 @@
-[Home](#Home)
+[[Home|Home]]
 
 Descripció funcional
 ====================
@@ -22,4 +22,4 @@ Esquema General
 ===============
 Aquest esquema enumera tots els components que generen els continguts mostrats per la web corporativa i pot servir per posar en context la ubicació de l'eina ROLSAC en el conjunt de mòduls disponibles.
 
-[[img src=Esquema_rolsac.png alt=OTAEMail]]
+[Esquema_rolsac](https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Introducci%C3%B3/attachment/Esquema_rolsac.png)

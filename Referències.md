@@ -1,3 +1,5 @@
+[[HOME]]
+
 Logo     | Referència
 -------- | ---------- 
 <img src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Refer%C3%A8ncies/attachment/caib.png" /> | * [Programari Lliure CAIB](http://programarilliure.caib.es/sacmicrofront/contenido.do?idsite=1625&cont=28507)<br/>* [Portal de l'Informador](http://administracionsbalears.net/rolsacpmafront/initPortal.do)

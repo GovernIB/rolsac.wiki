@@ -2,7 +2,9 @@
 
 
 ROLSAC és un gestor de continguts administratius. Per obtenir una idea del que és ROLSAC es pot llegir els següent articles disponibles en la web de l'Ibit: "[ROLSAC,SISTRA i HELIUM](http://blog.ibit.org/?p=5518 )" i "[Rolsac: Gestor de contenidos administrativos](http://blog.ibit.org/?p=3307)".<br>
-ROLSAC forma part del que s'ha anomenat el KitAnibal format pel següent conjunt de productes informàtics: [ROLSAC](http://sourceforge.net/apps/mediawiki/rolsac/), [SISTRA](http://sourceforge.net/apps/mediawiki/sistra/), [HELIUM](http://sourceforge.net/apps/mediawiki/gehelium), [REGISTRE](http://sourceforge.net/apps/mediawiki/registre/) i [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/).<br><br>
+ROLSAC forma part del que s'ha anomenat el KitAnibal format pel següent conjunt de productes informàtics: [ROLSAC, SISTRA, HELIUM, REGISTRE](https://github.com/GovernIB), ...
+
+El projecte [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/) també forma part de KitAnibal
 
 Podem trobar més informació de ROLSAC classificada en els següents punts:<br>
 

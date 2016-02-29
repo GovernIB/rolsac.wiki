@@ -29,7 +29,6 @@ Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#
   <div class="screenshot">
     <div class="image">
       <a target="_blank"  href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313665.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313665_thumb.jpg"/></a>
-      
       <br/>
       Back Office de Rolsac
       

@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 
 La instal·lació de ROLSAC fonamentalment es pot realitzar de tres formes diferents:
 
@@ -17,8 +17,8 @@ En aquest cas, ja és una instal·lació completa de ROLSAC realitzada en una <a
 Podeu trobar aquestes màquines virtual en la <a href="http://sourceforge.net/projects/rolsac/files/">zona de descarrègues de Rolsac</a> en la següent ruta /rolsac-x.y/rolsac-x.y.z/vmware/slax/.  Es molt recomanable llegir el document readme_ca.txt que trobareu en aquest directori ja que aquí s'explica com posar en marxa la màquina virtual.
 </td>
 <td>
-<a href="./attachment/ScreenShot_Maquina_Virtual.png" target="_blank">
-<img src="https://sourceforge.net/p/kitanibal/wiki/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/>
+<a href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual.png" target="_blank">
+<img src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/>
 </a>
 </td>
 </tr>
@@ -28,7 +28,7 @@ Podeu trobar aquestes màquines virtual en la <a href="http://sourceforge.net/pr
 Binari EAR
 ==========
 Si tenim una màquina preconfigurada amb una instal.lació de Java, JBoss i una base de dades (PostgreSQL o Oracle) llavors només hem de descarregar-nos el fitxer que encapsula tota l'aplicació ROLSAC (fitxer ear) i els fitxers de configuració. <br>
-Podeu trobar aquests fitxers en la [zona de descarrègues de Rolsac](http://sourceforge.net/projects/rolsac/files/) en la següent ruta /rolsac-x.y/rolsac-x.y.z/bin/ dins d'un zip.<br>
+Podeu trobar aquests fitxers en la [zona de binaris de Rolsac](hhttps://github.com/GovernIB/rolsac/tree/binaris) en la següent ruta /rolsac-x.y/rolsac-x.y.z/bin/ dins d'un zip o dins la [zona de Releases](https://github.com/GovernIB/rolsac/releases).<br>
 Per posar-ho tot en marxa s'han de seguir les instruccions que es descriuen dins del document "Guia_Rapida_de_Instalacio_de_Rolsac.pdf" que es pot trobar dins del mateix directori 'bin' o dins del subversion accedint a aquest enllaç: [Guia_Rapida_de_Instalacio_de_Rolsac](http://rolsac.svn.sourceforge.net/viewvc/rolsac/rolsac-core/branches/rolsac-1.1/doc/pdf/Guia_Rapida_de_Instalacio_de_Rolsac.pdf).
 
 

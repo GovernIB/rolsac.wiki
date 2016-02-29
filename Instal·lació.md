@@ -2,7 +2,7 @@
 
 La instal·lació de ROLSAC fonamentalment es pot realitzar de tres formes diferents:
 
-* [[Instal·lació#Màquina-virtual|A partir d'una Màquina Virtual]]
+* A partir d'una Màquina Virtual
 * A partir d'un Binari (.ear)
 * Compilant el codi font
 

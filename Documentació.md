@@ -4,12 +4,12 @@ Manuals
 =======
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[ROLSAC-1.1-MAN_USUARI_FINAL](https://github.com/GovernIB/rolsac/tree/master/doc) | Manual d'usuari versions 1.1
+[ROLSAC-1.3-MAN_USUARI_FINAL][ROLSAC-1.3-MAN_USUARI_FINAL](https://github.com/GovernIB/rolsac/tree/rolsac-1.3/doc/1.3/pdf) | Manual d'usuari versions 1.3
 [ROLSAC-1.2-MAN_USUARI_FINAL](https://github.com/GovernIB/rolsac/tree/master/doc) | Manual d'usuari versions 1.2
 [ROLSAC-1.2-API_V2_MAN_DVLP](https://github.com/GovernIB/rolsac/tree/master/doc) | Manual per a desenvolupadors que vulguin estendre la funcionalitat de l'API v2
 [ROLSAC-1.2-API_V2_MAN_INTG](https://github.com/GovernIB/rolsac/tree/master/doc) | Manual per a integradors que vulguin utilitzar l'API v2 en tercers projectes
 [ROLSAC-1.2-API_V2_JAVADOC](https://github.com/GovernIB/rolsac/tree/master/doc) | JavaDoc Rolsac API v2
-
+[ROLSAC-1.1-MAN_USUARI_FINAL](https://github.com/GovernIB/rolsac/tree/master/doc) | Manual d'usuari versions 1.1
 <br>
 
 Instal·lació i Compilació

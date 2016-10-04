@@ -22,4 +22,4 @@ Esquema General
 ===============
 Aquest esquema enumera tots els components que generen els continguts mostrats per la web corporativa i pot servir per posar en context la ubicació de l'eina ROLSAC en el conjunt de mòduls disponibles.
 
-![Esquema Rolsac](https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Introducci%C3%B3/attachment/Esquema_rolsac.png)
+![Esquema Rolsac](https://github.com/GovernIB/maven/raw/binaris/rolsac/wiki_Attachments/Introducci%C3%B3/attachment/Esquema_rolsac.png)

@@ -17,8 +17,8 @@ En aquest cas, ja és una instal·lació completa de ROLSAC realitzada en una <a
 Podeu trobar aquestes màquines virtual en la <a href="http://sourceforge.net/projects/rolsac/files/">zona de descarrègues de Rolsac</a> en la següent ruta /rolsac-x.y/rolsac-x.y.z/vmware/slax/.  Es molt recomanable llegir el document readme_ca.txt que trobareu en aquest directori ja que aquí s'explica com posar en marxa la màquina virtual.
 </td>
 <td>
-<a href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual.png" target="_blank">
-<img src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/>
+<a href="https://github.com/GovernIB/maven/raw/binaris/rolsac/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual.png" target="_blank">
+<img src="https://github.com/GovernIB/maven/raw/binaris/rolsac/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/>
 </a>
 </td>
 </tr>

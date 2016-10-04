@@ -28,7 +28,7 @@ Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#
   
   <div class="screenshot">
     <div class="image">
-      <a target="_blank"  href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313665.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313665_thumb.jpg"/></a>
+      <a target="_blank"  href="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313665.jpg"><img alt="Screenshot thumbnail" src="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313665_thumb.jpg"/></a>
       <br/>
       Back Office de Rolsac
       
@@ -38,7 +38,7 @@ Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#
   
   <div class="screenshot">
     <div class="image">
-      <a target="_blank"  href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313669.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313669_thumb.jpg"/></a>
+      <a target="_blank"  href="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313669.jpg"><img alt="Screenshot thumbnail" src="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313669_thumb.jpg"/></a>
       
       <br/>
       Detalls del Procediment de petició de Llicència d'Obra
@@ -49,7 +49,7 @@ Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#
   
   <div class="screenshot">
     <div class="image">
-      <a target="_blank"  href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313667.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313667_thumb.jpg"/></a>
+      <a target="_blank"  href="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313667.jpg"><img alt="Screenshot thumbnail" src="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313667_thumb.jpg"/></a>
       
       <br/>
       Procediments Administratius de Santa Margalida
@@ -60,7 +60,7 @@ Enviau les vostres dubtes o problemes a <a href="&#109;&#97;&#105;&#108;&#116;&#
   
   <div class="screenshot">
     <div class="image">
-      <a target="_blank"  href="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313663.jpg"><img alt="Screenshot thumbnail" src="https://raw.githubusercontent.com/GovernIB/rolsac/binaris/projectinfo_Attachments/screenshots/313663_thumb.jpg"/></a>
+      <a target="_blank"  href="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313663.jpg"><img alt="Screenshot thumbnail" src="https://github.com/GovernIB/maven/raw/binaris/rolsac/projectinfo_Attachments/screenshots/313663_thumb.jpg"/></a>
 
 
 
